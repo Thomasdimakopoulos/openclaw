@@ -17,8 +17,6 @@ from datetime import date, datetime, timedelta
 from typing import Any, Dict, Iterable, List, Optional, Tuple
 
 
-import utils.transport
-import utils.session
 def eprint(msg: str) -> None:
     print(msg, file=sys.stderr)
 
